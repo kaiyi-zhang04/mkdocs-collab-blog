@@ -1,0 +1,10 @@
+site_name: Collaborative Markdown Blog
+site_description: A collaborative markdown knowledge base for Git practice.
+site_author: Lab Team
+
+theme:
+  name: material
+  language: zh
+
+nav:
+  - 首页: index.md
