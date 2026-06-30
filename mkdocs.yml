@@ -8,3 +8,4 @@ theme:
 
 nav:
   - 首页: index.md
+  - Git 基础入门: posts/git-basics.md
